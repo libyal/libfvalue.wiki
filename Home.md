@@ -6,5 +6,5 @@ Project information:
 
 For more information see:
 * [How to build from source](https://github.com/libyal/libfvalue/wiki/Building)
-* [Downloads](https://googledrive.com/host/0B3fBvzttpiiSNGNYME1wT0FRRTg/)
+* [Downloads](https://github.com/libyal/libfvalue/releases)
 
